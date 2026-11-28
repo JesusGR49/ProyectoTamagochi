@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/fondo"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/textoTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Evolución"
+        android:textSize="26sp"
+        style="@style/TextoRetro.Titulo" />
+
+    <TextView
+        android:id="@+id/textoSubtitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="Algo está pasando..."
+        style="@style/TextoRetro.Mini" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="260dp"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/pantalla_lcd">
+
+        <com.example.proyectotamagochi.arte.EscenaView
+            android:id="@+id/escena"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="7dp" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/textoNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:visibility="invisible"
+        style="@style/TextoRetro.Titulo" />
+
+    <TextView
+        android:id="@+id/textoMotivo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:visibility="invisible"
+        style="@style/TextoRetro.Cuerpo" />
+
+    <TextView
+        android:id="@+id/textoVentaja"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:textColor="@color/amarillo"
+        android:visibility="invisible"
+        style="@style/TextoRetro.Cuerpo" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/botonContinuar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:text="Continuar"
+        android:visibility="invisible"
+        style="@style/BotonRetro.Amarillo" />
+</LinearLayout>

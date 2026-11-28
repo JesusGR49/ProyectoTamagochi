@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raiz"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/titulo_app"
+            android:textSize="30sp"
+            style="@style/TextoRetro.Titulo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="@string/subtitulo_app"
+            style="@style/TextoRetro.Mini" />
+
+        <!-- Pantalla con el personaje saludando -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="170dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/pantalla_lcd">
+
+            <com.example.proyectotamagochi.arte.EscenaView
+                android:id="@+id/escenaLogin"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="7dp" />
+        </FrameLayout>
+
+        <!-- Formulario -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:orientation="vertical"
+            android:background="@drawable/panel"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tituloFormulario"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Iniciar sesión"
+                style="@style/TextoRetro.Subtitulo" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/aviso_login"
+                style="@style/TextoRetro.Cuerpo" />
+
+            <EditText
+                android:id="@+id/campoUsuario"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:hint="@string/usuario"
+                android:inputType="text"
+                android:maxLength="20"
+                android:autofillHints="username"
+                style="@style/CampoRetro" />
+
+            <EditText
+                android:id="@+id/campoContrasena"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:hint="@string/contrasena"
+                android:inputType="textPassword"
+                android:maxLength="32"
+                android:autofillHints="password"
+                style="@style/CampoRetro" />
+
+            <TextView
+                android:id="@+id/textoError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/rojo"
+                android:visibility="gone"
+                style="@style/TextoRetro.Cuerpo" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/botonPrincipal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/entrar"
+                style="@style/BotonRetro" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/botonCambiarModo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Crear una cuenta nueva"
+                style="@style/BotonRetro.Gris" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:text="Tu cuenta y tu partida se guardan solo en este teléfono. El juego funciona sin internet."
+            style="@style/TextoRetro.Mini" />
+    </LinearLayout>
+</ScrollView>

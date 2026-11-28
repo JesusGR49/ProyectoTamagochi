@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ===== Fondo tipo consola / CRT ===== -->
+    <color name="fondo">#0E0F1C</color>
+    <color name="fondo_alt">#15172B</color>
+    <color name="panel">#232647</color>
+    <color name="panel_claro">#30355E</color>
+    <color name="panel_hundido">#141733</color>
+
+    <!-- ===== Bordes pixelados ===== -->
+    <color name="borde_oscuro">#07080F</color>
+    <color name="borde_claro">#5B63A8</color>
+
+    <!-- ===== Texto ===== -->
+    <color name="texto">#F2F4FF</color>
+    <color name="texto_suave">#A8AFD8</color>
+    <color name="texto_tenue">#8690C9</color>
+
+    <!-- ===== Acentos noventeros ===== -->
+    <color name="naranja">#FF8A2B</color>
+    <color name="naranja_osc">#C45E12</color>
+    <color name="turquesa">#2BE0D0</color>
+    <color name="turquesa_osc">#17A99C</color>
+    <color name="magenta">#FF4D8D</color>
+    <color name="magenta_osc">#C42E63</color>
+    <color name="amarillo">#FFD23F</color>
+    <color name="amarillo_osc">#C9A016</color>
+    <color name="verde">#4CD964</color>
+    <color name="verde_osc">#2FA347</color>
+    <color name="rojo">#E8463A</color>
+    <color name="rojo_osc">#A62B22</color>
+    <color name="morado">#8B5CF6</color>
+    <color name="azul">#3DA5FF</color>
+
+    <!-- ===== Barras de bienestar ===== -->
+    <color name="barra_alimentacion">#FF8A2B</color>
+    <color name="barra_felicidad">#FFD23F</color>
+    <color name="barra_energia">#2BE0D0</color>
+    <color name="barra_higiene">#3DA5FF</color>
+    <color name="barra_salud">#4CD964</color>
+    <color name="barra_fuerza">#FF4D8D</color>
+    <color name="barra_furia">#E8463A</color>
+
+    <!-- ===== Habitacion ===== -->
+    <color name="pared">#4A3F7A</color>
+    <color name="pared_alt">#564A8C</color>
+    <color name="piso">#8B5A33</color>
+    <color name="piso_alt">#9C6940</color>
+    <color name="zoclo">#3A3160</color>
+</resources>

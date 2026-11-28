@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">RetroPet 90</string>
+
+    <!-- ===== Login / inicio ===== -->
+    <string name="titulo_app">RetroPet 90</string>
+    <string name="subtitulo_app">Simulador de mascota virtual · Universo RECREO</string>
+    <string name="usuario">Usuario</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="entrar">Entrar</string>
+    <string name="crear_cuenta">Crear cuenta</string>
+    <string name="continuar_partida">Continuar partida</string>
+    <string name="nueva_partida">Nueva partida</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+    <string name="aviso_login">Necesitas una cuenta local para guardar tu avance. Funciona sin internet.</string>
+
+    <!-- ===== Selección de personaje ===== -->
+    <string name="elige_personaje">Elige tu personaje</string>
+    <string name="nombre_mascota">Nombre de tu mascota</string>
+    <string name="dificultad">Dificultad</string>
+    <string name="empezar">Empezar a cuidar</string>
+
+    <!-- ===== Navegación ===== -->
+    <string name="nav_hogar">Hogar</string>
+    <string name="nav_cuidados">Cuidar</string>
+    <string name="nav_juegos">Jugar</string>
+    <string name="nav_tienda">Tienda</string>
+    <string name="nav_misiones">Misiones</string>
+
+    <!-- ===== Indicadores ===== -->
+    <string name="alimentacion">Alimentación</string>
+    <string name="felicidad">Felicidad</string>
+    <string name="energia">Energía</string>
+    <string name="higiene">Higiene</string>
+    <string name="salud">Salud</string>
+    <string name="fuerza">Fuerza</string>
+    <string name="furia">Furia</string>
+
+    <!-- ===== Acciones ===== -->
+    <string name="accion_alimentar">Alimentar</string>
+    <string name="accion_jugar">Jugar</string>
+    <string name="accion_dormir">Dormir</string>
+    <string name="accion_despertar">Despertar</string>
+    <string name="accion_banar">Bañar</string>
+    <string name="accion_curar">Curar</string>
+    <string name="accion_entrenar">Entrenar</string>
+
+    <!-- ===== Tienda / inventario ===== -->
+    <string name="tienda">Tienda</string>
+    <string name="inventario">Inventario</string>
+    <string name="comprar">Comprar</string>
+    <string name="usar">Usar</string>
+    <string name="equipar">Equipar</string>
+    <string name="retirar">Retirar</string>
+    <string name="monedas">Monedas</string>
+
+    <!-- ===== Misiones ===== -->
+    <string name="misiones_diarias">Misiones diarias</string>
+    <string name="misiones_logros">Logros</string>
+    <string name="reclamar">Reclamar</string>
+    <string name="reclamada">Reclamada</string>
+
+    <!-- ===== Progreso ===== -->
+    <string name="progreso">Progreso y evolución</string>
+    <string name="nivel">Nivel</string>
+    <string name="experiencia">Experiencia</string>
+    <string name="evolucion">Evolución</string>
+
+    <!-- ===== Configuración ===== -->
+    <string name="configuracion">Configuración</string>
+    <string name="sonido">Sonido y vibración</string>
+    <string name="notificaciones">Notificaciones</string>
+    <string name="reiniciar_partida">Reiniciar partida</string>
+
+    <!-- ===== Minijuegos ===== -->
+    <string name="minijuegos">Minijuegos</string>
+    <string name="jugar_ya">Jugar</string>
+    <string name="instrucciones">Instrucciones</string>
+    <string name="repetir">Repetir</string>
+    <string name="salir">Salir</string>
+    <string name="puntuacion">Puntuación</string>
+    <string name="record">Récord</string>
+
+    <!-- ===== Notificaciones ===== -->
+    <string name="canal_cuidados">Avisos de cuidado</string>
+    <string name="canal_cuidados_desc">Te avisa cuando tu mascota necesita atención.</string>
+    <string name="canal_descanso">Fin de descanso</string>
+    <string name="canal_descanso_desc">Te avisa cuando tu mascota terminó de dormir.</string>
+</resources>

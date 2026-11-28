@@ -1,0 +1,161 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema base: consola retro, siempre oscuro para conservar el look CRT. -->
+    <style name="Base.Theme.ProyectoTamagochi" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/naranja</item>
+        <item name="colorOnPrimary">@color/borde_oscuro</item>
+        <item name="colorSecondary">@color/turquesa</item>
+        <item name="colorOnSecondary">@color/borde_oscuro</item>
+        <item name="colorSurface">@color/panel</item>
+        <item name="colorOnSurface">@color/texto</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/fondo</item>
+        <item name="android:navigationBarColor">@color/fondo</item>
+        <item name="android:textColorPrimary">@color/texto</item>
+        <item name="android:textColorSecondary">@color/texto_suave</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.ProyectoTamagochi" parent="Base.Theme.ProyectoTamagochi" />
+
+    <!-- ===================== Texto ===================== -->
+
+    <style name="TextoRetro">
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="TextoRetro.Titulo">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/amarillo</item>
+    </style>
+
+    <style name="TextoRetro.Subtitulo">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/turquesa</item>
+    </style>
+
+    <style name="TextoRetro.Cuerpo">
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+        <item name="android:textColor">@color/texto_suave</item>
+    </style>
+
+    <style name="TextoRetro.Mini">
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:textColor">@color/texto_tenue</item>
+    </style>
+
+    <!-- ===================== Botones ===================== -->
+
+    <style name="BotonRetro">
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textColor">@color/borde_oscuro</item>
+        <item name="android:background">@drawable/btn_naranja</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="BotonRetro.Turquesa">
+        <item name="android:background">@drawable/btn_turquesa</item>
+    </style>
+
+    <style name="BotonRetro.Magenta">
+        <item name="android:background">@drawable/btn_magenta</item>
+    </style>
+
+    <style name="BotonRetro.Amarillo">
+        <item name="android:background">@drawable/btn_amarillo</item>
+    </style>
+
+    <style name="BotonRetro.Verde">
+        <item name="android:background">@drawable/btn_verde</item>
+    </style>
+
+    <style name="BotonRetro.Rojo">
+        <item name="android:background">@drawable/btn_rojo</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+
+    <style name="BotonRetro.Morado">
+        <item name="android:background">@drawable/btn_morado</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+
+    <style name="BotonRetro.Azul">
+        <item name="android:background">@drawable/btn_azul</item>
+    </style>
+
+    <style name="BotonRetro.Gris">
+        <item name="android:background">@drawable/btn_gris</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+
+    <style name="BotonRetro.Chico">
+        <item name="android:minHeight">38dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+    </style>
+
+    <!-- ===================== Dialogos ===================== -->
+
+    <!-- Los dialogos del sistema salian en tema claro y no se leian
+         sobre la interfaz oscura del juego. -->
+    <style name="DialogoRetro" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/panel_borde_claro</item>
+        <item name="android:textColorPrimary">@color/texto</item>
+        <item name="android:textColorSecondary">@color/texto_suave</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="colorAccent">@color/naranja</item>
+        <item name="android:colorBackground">@color/panel</item>
+        <item name="android:textColorAlertDialogListItem">@color/texto</item>
+        <item name="android:windowTitleStyle">@style/DialogoRetro.Titulo</item>
+        <item name="buttonBarPositiveButtonStyle">@style/DialogoRetro.Boton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/DialogoRetro.Boton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/DialogoRetro.Boton</item>
+    </style>
+
+    <style name="DialogoRetro.Titulo" parent="TextAppearance.AppCompat.Title">
+        <item name="android:textColor">@color/amarillo</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+
+    <style name="DialogoRetro.Boton" parent="Widget.AppCompat.Button.Borderless.Colored">
+        <item name="android:textColor">@color/naranja</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- ===================== Campos ===================== -->
+
+    <style name="CampoRetro">
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textColorHint">@color/texto_tenue</item>
+        <item name="android:background">@drawable/panel_hundido</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:minHeight">52dp</item>
+    </style>
+
+</resources>

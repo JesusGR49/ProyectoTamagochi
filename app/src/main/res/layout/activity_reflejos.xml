@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/fondo"
+    android:padding="12dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ring de lucha"
+        android:textSize="19sp"
+        style="@style/TextoRetro.Titulo" />
+
+    <!-- ===== Instrucciones ===== -->
+    <LinearLayout
+        android:id="@+id/panelInstrucciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        android:background="@drawable/panel"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/instrucciones"
+            style="@style/TextoRetro.Subtitulo" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="1. Aparece una flecha y tienes que tocar ese mismo botón.\n2. La barra marca lo que te queda de tiempo y se acorta con cada acierto.\n3. Tienes 3 vidas. Ganas al llegar a 20 aciertos.\n\nGolpe especial: con 50 o más de Fuerza se habilita una vez por partida y duplica los puntos del siguiente acierto."
+            style="@style/TextoRetro.Cuerpo" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/botonIniciar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Subir al ring"
+            style="@style/BotonRetro.Magenta" />
+    </LinearLayout>
+
+    <!-- ===== Marcadores ===== -->
+    <LinearLayout
+        android:id="@+id/panelDatos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        android:background="@drawable/panel_hundido"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/textoVidas"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:textColor="@color/rojo" />
+
+        <TextView
+            android:id="@+id/textoAciertos"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:textColor="@color/turquesa" />
+
+        <TextView
+            android:id="@+id/textoCombo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:textColor="@color/amarillo" />
+
+        <TextView
+            android:id="@+id/textoPuntos"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:textColor="@color/magenta" />
+    </LinearLayout>
+
+    <!-- ===== Zona de la señal ===== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/zona_juego"
+        android:padding="12dp">
+
+        <com.example.proyectotamagochi.vista.SpriteView
+            android:id="@+id/spriteFlecha"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <com.example.proyectotamagochi.vista.BarraStatView
+            android:id="@+id/barraTiempo"
+            android:layout_width="match_parent"
+            android:layout_height="16dp"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+    <!-- ===== Controles en cruz ===== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/botonArriba"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Arriba"
+            style="@style/BotonRetro.Azul" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/botonIzquierda"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="Izq"
+                style="@style/BotonRetro.Azul" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/botonGolpe"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.4"
+                android:layout_marginEnd="6dp"
+                android:text="Golpe x2"
+                style="@style/BotonRetro.Amarillo" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/botonDerecha"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Der"
+                style="@style/BotonRetro.Azul" />
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/botonAbajo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Abajo"
+            style="@style/BotonRetro.Azul" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textoResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/panel_hundido"
+        android:padding="10dp"
+        android:visibility="gone"
+        style="@style/TextoRetro.Cuerpo" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/botonRepetir"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:text="@string/repetir"
+            style="@style/BotonRetro.Amarillo" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/botonSalir"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/salir"
+            style="@style/BotonRetro.Gris" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/fondo"
+    android:padding="12dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Memoria del recreo"
+        android:textSize="19sp"
+        style="@style/TextoRetro.Titulo" />
+
+    <!-- ===== Instrucciones (antes de empezar) ===== -->
+    <LinearLayout
+        android:id="@+id/panelInstrucciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        android:background="@drawable/panel"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/instrucciones"
+            style="@style/TextoRetro.Subtitulo" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="1. Toca dos cartas por turno.\n2. Si son iguales se quedan destapadas.\n3. Junta los 8 pares antes de gastar 24 movimientos o 90 segundos.\n\nPremio: entre menos movimientos gastes y más tiempo te sobre, más monedas y experiencia te llevas."
+            style="@style/TextoRetro.Cuerpo" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/botonIniciar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Empezar"
+            style="@style/BotonRetro.Turquesa" />
+    </LinearLayout>
+
+    <!-- ===== Marcadores ===== -->
+    <LinearLayout
+        android:id="@+id/panelDatos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        android:background="@drawable/panel_hundido"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/textoPares"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:textColor="@color/turquesa" />
+
+        <TextView
+            android:id="@+id/textoMovimientos"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:textColor="@color/amarillo" />
+
+        <TextView
+            android:id="@+id/textoTiempo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:textColor="@color/magenta" />
+    </LinearLayout>
+
+    <!-- ===== Tablero ===== -->
+    <LinearLayout
+        android:id="@+id/tablero"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        android:background="@drawable/zona_juego"
+        android:padding="8dp" />
+
+    <!-- ===== Resultado ===== -->
+    <TextView
+        android:id="@+id/textoResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/panel_hundido"
+        android:padding="10dp"
+        android:visibility="gone"
+        style="@style/TextoRetro.Cuerpo" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/botonRepetir"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:text="@string/repetir"
+            style="@style/BotonRetro.Amarillo" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/botonSalir"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/salir"
+            style="@style/BotonRetro.Gris" />
+    </LinearLayout>
+</LinearLayout>

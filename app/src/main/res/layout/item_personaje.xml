@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/carta"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@drawable/carta_tienda"
+    android:padding="8dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <com.example.proyectotamagochi.arte.EscenaView
+        android:id="@+id/sprite"
+        android:layout_width="match_parent"
+        android:layout_height="92dp" />
+
+    <TextView
+        android:id="@+id/nombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:fontFamily="monospace"
+        android:textColor="@color/texto"
+        android:maxLines="2" />
+
+    <TextView
+        android:id="@+id/etiquetaExtra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:gravity="center"
+        android:textSize="9sp"
+        android:fontFamily="monospace"
+        android:textColor="@color/amarillo"
+        android:visibility="gone" />
+</LinearLayout>

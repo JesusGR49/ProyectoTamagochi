@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- El juego usa el mismo look CRT oscuro en modo claro y oscuro. -->
+    <style name="Theme.ProyectoTamagochi" parent="Base.Theme.ProyectoTamagochi" />
+</resources>

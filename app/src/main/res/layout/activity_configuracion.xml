@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/configuracion"
+            style="@style/TextoRetro.Titulo" />
+
+        <!-- ===== Interruptores ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:background="@drawable/panel"
+            android:padding="14dp">
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switchSonido"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/sonido"
+                android:fontFamily="monospace"
+                android:textColor="@color/texto"
+                android:minHeight="48dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tonos y vibración al hacer acciones, ganar premios o fallar."
+                style="@style/TextoRetro.Mini" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switchNotificaciones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/notificaciones"
+                android:fontFamily="monospace"
+                android:textColor="@color/texto"
+                android:minHeight="48dp" />
+
+            <TextView
+                android:id="@+id/textoEstadoNotifs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/TextoRetro.Mini" />
+        </LinearLayout>
+
+        <!-- ===== Cuenta y partida ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:background="@drawable/panel"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cuenta y partida"
+                style="@style/TextoRetro.Subtitulo" />
+
+            <TextView
+                android:id="@+id/textoCuenta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                style="@style/TextoRetro.Cuerpo" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/botonCerrarSesion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="@string/cerrar_sesion"
+                style="@style/BotonRetro.Gris" />
+        </LinearLayout>
+
+        <!-- ===== Cuentas de demostración ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:background="@drawable/panel"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cuentas de demostración"
+                style="@style/TextoRetro.Subtitulo" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Crea ocho cuentas listas para enseñar el juego: una por cada nivel, más una con el nivel máximo, evolucionada y con todos los artículos y accesorios. No toca tu partida."
+                style="@style/TextoRetro.Cuerpo" />
+
+            <TextView
+                android:id="@+id/textoDemo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="monospace"
+                android:textSize="11sp"
+                android:lineSpacingExtra="2dp"
+                android:textColor="@color/turquesa" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/botonDemo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Generar cuentas de demostración"
+                style="@style/BotonRetro.Morado" />
+        </LinearLayout>
+
+        <!-- ===== Zona peligrosa ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:background="@drawable/panel"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Reiniciar"
+                android:textColor="@color/rojo"
+                style="@style/TextoRetro.Subtitulo" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Borra la partida actual: estadísticas, monedas, inventario, decoración, misiones, nivel y evolución. Tu cuenta se queda, pero el avance no se puede recuperar."
+                style="@style/TextoRetro.Cuerpo" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/botonReiniciar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="@string/reiniciar_partida"
+                style="@style/BotonRetro.Rojo" />
+        </LinearLayout>
+
+        <!-- ===== Reglas documentadas ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:background="@drawable/panel_hundido"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Reglas de deterioro (documentadas)"
+                style="@style/TextoRetro.Mini" />
+
+            <TextView
+                android:id="@+id/textoReglas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="monospace"
+                android:textSize="11sp"
+                android:lineSpacingExtra="3dp"
+                android:textColor="@color/turquesa" />
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/botonVolver"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="16dp"
+            android:text="Volver al hogar"
+            style="@style/BotonRetro" />
+    </LinearLayout>
+</ScrollView>
